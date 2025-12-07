@@ -1,0 +1,6 @@
+Stock Portfolio Summary
+------------------------
+GOOG: 100 × $140 = $14000
+AMZN: 100 × $150 = $15000
+
+Total Investment = $29000
